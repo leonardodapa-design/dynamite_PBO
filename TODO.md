@@ -1,0 +1,3 @@
+- [x] Tambahkan method findBySiswaIdOrderByTanggalDesc di AbsensiRepository.java
+- [x] Update AbsensiService.getBySiswaId untuk menggunakan method baru
+- [x] Test aplikasi untuk memastikan foto absensi terbaru ditampilkan di index.html
